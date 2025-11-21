@@ -26,3 +26,17 @@ class MyWidget extends StatelessWidget {
 Card(
   Color: Colors.red,
   child: Text("Card with color", style: TextStyle(fontSize: 16.0)),
+)
+Container(
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(12.0),
+      color: Colors.red,
+    ),
+    child: Text("Container with color", style: TextStyle(fontSize: 16.0)),
+),
+
+card(
+  elevation: 8, //tinggi bayangan
+  Color: Colors.yellow,
+  child: Text("Tinggi bayangan Shadow", style: TextStyle(fontSize: 12.0)),
+),
