@@ -94,7 +94,7 @@ class MyCard extends StatelessWidget {
                 ),
               ),
 
-              SizedBox(height: 10),
+              SizedBox(height: 15),
 
               Card(
                 shape: RoundedRectangleBorder(
@@ -105,6 +105,16 @@ class MyCard extends StatelessWidget {
                 child: Text(
                   "Border tiak menimpa konten",
                   style: TextStyle(fontSize: 10.0)
+                ),
+              ),
+
+              SizedBox(height: 15),
+
+              Card(
+                clipBehavior: Clip.antiAlias,
+                child: Text(
+                  "Anti alias clip Card",
+                  style: TextStyle(fontSize: 14.0)
                 ),
 
           //     Card(
