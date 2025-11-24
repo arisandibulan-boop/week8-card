@@ -134,15 +134,15 @@ class MyCard extends StatelessWidget {
                   ),
                 )
 
-                // Card(
-                //   shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30.0)),
-                //   child: Padding(
-                //     padding: const EdgeInsetsGeometry.all(8.0),
-                //     child: Text(
-                //       "Custom border Radius Card", 
-                //       style: TextStyle(fontSize: 14.0)),
-                //   ),
-                // ),
+                Card(
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30.0)),
+                  child: Padding(
+                    padding: const EdgeInsetsGeometry.all(8.0),
+                    child: Text(
+                      "Custom border Radius Card", 
+                      style: TextStyle(fontSize: 14.0)),
+                  ),
+                ),
 
 
           //     Card(
