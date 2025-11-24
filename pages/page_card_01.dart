@@ -116,6 +116,34 @@ class MyCard extends StatelessWidget {
                   "Anti alias clip Card",
                   style: TextStyle(fontSize: 14.0)
                 ),
+              ),
+              Card(
+                semanticContainer: true,
+                child: Padding(
+                  child: Text(
+                    "Smantic true",
+                    style: TextStyle(fontSize: 14.0,
+                    ),
+                  ),
+                )
+
+                Card(
+                  shadowColor: Colors.red,
+                  child: Padding(
+                    padding: const EdgeInsetsGeometry.all(8.0)
+                  ),
+                )
+
+                Card(
+                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30.0)),
+                  child: Padding(
+                    padding: const EdgeInsetsGeometry.all(8.0),
+                    child: Text(
+                      "Custom border Radius Card", 
+                      style: TextStyle(fontSize: 14.0)),
+                  ),
+                ),
+                
 
           //     Card(
           //       elevation: 10,
