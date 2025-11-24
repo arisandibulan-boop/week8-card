@@ -1,5 +1,8 @@
+import 'package:flutter/material.dart';
+import 'package:week8_card/Card.dart';
+
 void main() {
-  runApp(MyApp());
+  runApp(const MyApp());
 }
 
 class MyApp extends StatelessWidget {
@@ -7,17 +10,11 @@ class MyApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-      title: const Text("Dashboard"),
-      actions: const [],
-    ),
-            body: SingleChildScrollView(
-              child: Container(
-                padding: const EdgeInsets.all(20.0),
-                child: const Column(
-                  children: [],
-                ),
-              ),
-            ),
-          );
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+      title: 'Latihan Card',
+      theme: ThemeData(primarySwatch: Colors.blue),
+      home: const Card(),
+    );
+  }
+}
