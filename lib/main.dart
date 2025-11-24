@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:week8_card/Card.dart';
 
 void main() {
   runApp(const MyApp());
