@@ -240,7 +240,7 @@ class MyCard extends StatelessWidget {
 
                           SizedBox(height: 10),
 
-                          //Buat text "Flutter Developer"
+                          //Buat text title "Flutter Developer"
                           Text(
                             "Flutter Developer",
                             style: TextStyle(
@@ -257,11 +257,21 @@ class MyCard extends StatelessWidget {
                               mainAxisAlignment: MainAxisAlignment.start,
                               children: [
                                 Text("100 Followers", style: TextStyle(fontSize: 12.0, color: Colors.black)),
+                                SizedBox(width: 10.0),
                                 Text("25 years", style: TextStyle(fontSize: 12.0, color: Colors.black)),
+                                SizedBox(width: 10.0),
                                 Text("250 Projects", style: TextStyle(fontSize: 12.0, color: Colors.black)),
                               ],
                             ),
-                        ],
+
+                            Padding(
+                              padding: const EdgeInsets.all(8.0),
+                              child: Column(
+                              
+                              
+                              
+                                                      ,
+                            )],
                       ),
                     ],
                   ),
