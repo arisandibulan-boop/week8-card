@@ -199,14 +199,59 @@ class MyCard extends StatelessWidget {
                     style: TextStyle(fontSize: 12.0, color: Colors.white),
                   ),
                 ),
+              ),
+              Card(
+                elevation: 10,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(20.0),
+                ),
+                //child di ganti jadi row
+                //membuat widget widget di dalam card
+                child: Padding(
+                  padding: EdgeInsets.all(16.0),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      //container dengan circle avatar + foto
+                      //Text name
+                      //container dengan BoxDecoration circular
+                      //dengan text "Flower Developer"
+                      //Row dengan 3 Row
+//                       Container(
+//                         decoration: BoxDecoration(
+//                           //circle kita bisa tab untuk shortcut
+//                           //"circle"
+//                           shape: BoxShape.circle,
+//                         ),
+//                         child: CircleAvatar(
+//                           radius: 40.0,
+//                           backgroundImage: AssetImage('assets/foto1.jpg'),
+//                         ),
+//                       ),
+//                       SizedBox(width: 16.0),
+//                       Column(
+//                         crossAxisAlignment: CrossAxisAlignment.start,
+//                         children: [
+//                           Text(
+//                             "Card dengan Rounded Corners",
+//                             style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
+//                           ),
+//                           SizedBox(height: 10),
+//                       Text(
+//                         "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
+//                         style: TextStyle(fontSize: 14.0),
+//                       ),
+//                     ],
+//                   ),
+//                 ),
 
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
+//             ],
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
 
 
 
