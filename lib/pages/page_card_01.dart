@@ -293,6 +293,19 @@ class MyCard extends StatelessWidget {
                                   offset: Offset(0, 5),
                                 ),
                               ],
+                            ),
+
+                            sizedBox(height: 10),
+                            //Text nama
+                            Text(
+                              "Yehezkiel Arisandi Bulan",
+                              style: TextStyle(
+                                fontSize: 26.0, 
+                                fontWeight: FontWeight.bold,
+                                color: Colors.white,
+                              ),
+                            ),
+                            
                               
                               
                               
