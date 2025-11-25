@@ -154,17 +154,17 @@ class MyCard extends StatelessWidget {
                 child: Padding(
                   //padding
                   padding: const EdgeInsets.all(20.0),
-//                   //membuat column untuk menempatkan text Title
-//                   child: Column(
-//                     crossAxisAlignment: CrossAxisAlignment.start,
-//                     children: [
-//                       const Text(
-//                         "Tentang Saya",
-//                         style: TextStyle(
-//                           fontSize: 20.0,
-//                           fontWeight: FontWeight.bold,
-//                         ),
-//                       ),
+                  //membuat column untuk menempatkan text Title
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        "Tentang Saya",
+                        style: TextStyle(
+                          fontSize: 20.0,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
 
 //                       const SizedBox(height: 12.0),
 //                       Text(
