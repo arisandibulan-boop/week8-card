@@ -166,34 +166,47 @@ class MyCard extends StatelessWidget {
                         ),
                       ),
 
-//                       const SizedBox(height: 12.0),
-//                       Text(
-//                         "Halo, nama saya Yehezkiel Arisandi Bulan. Saya seorang pengembang aplikasi mobile dengan pengalaman lebih dari X tahun dalam mengembangkan aplikasi Android dan iOS menggunakan Flutter. Saya memiliki minat besar pada pengembangan UI/UX yang responsif, integrasi API, serta penerapan arsitektur aplikasi yang efisien. Saya selalu antusias mempelajari teknologi baru untuk meningkatkan kualitas produk digital.",
-//                         style: TextStyle(
-//                           fontSize: 15.0,
-//                           color: Colors.grey[700],
-//                           height: 1.5,
-//                         ),
-//                         textAlign: TextAlign.justify,
-//                       ),
-//                     ],
-//                   ),
-//                 ),
-//               ),
-//             ],
-//           ),
-//         ),
-//       ),
-//     );
-//   }
-// }
+                      const SizedBox(height: 12.0),
+                      Text(
+                        "Halo, nama saya Yehezkiel Arisandi Bulan. Saya seorang pengembang aplikasi mobile dengan pengalaman lebih dari X tahun dalam mengembangkan aplikasi Android dan iOS menggunakan Flutter. Saya memiliki minat besar pada pengembangan UI/UX yang responsif, integrasi API, serta penerapan arsitektur aplikasi yang efisien. Saya selalu antusias mempelajari teknologi baru untuk meningkatkan kualitas produk digital.",
+                        style: TextStyle(
+                          fontSize: 15.0,
+                          color: Colors.grey[700],
+                          height: 1.5,
+                        ),
+                        textAlign: TextAlign.justify,
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              Card(
+                elevation: 8,
+                shadowColor: Colors.red,  
+                //contoh memotong gradient melengkung
+                //dan jika tidak digunakan maka akan menjadi kotak biasa
+                clipBehavior: Clip.antiAlias,
+                child: Container(
+                  decoration: BoxDecoration(
+                    gradient: LinearGradient(
+                      begin: Alignment.topRight,
+                      end: Alignment.bottomLeft,
+                      colors: [Colors.red, Colors.blue],
+                    ),
+                  ),
+                  child: Text(
+                    "Gradient Card dengan Clip Anti Alias",
+                    style: TextStyle(fontSize: 12.0, color: Colors.white),
+                  ),
+                ),
 
-
-
-
-
-
-
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
 
 
 
