@@ -149,94 +149,99 @@ class MyCard extends StatelessWidget {
                   ),
                 ),
               ),
-            ],
-          ),
-        ),
-      ),
-    );
-  }
-}
+              Card(
+                elevation: 8,
+                child: Padding(
+                  //padding
+                  padding: const EdgeInsets.all(20.0),
+//                   //membuat column untuk menempatkan text Title
+//                   child: Column(
+//                     crossAxisAlignment: CrossAxisAlignment.start,
+//                     children: [
+//                       const Text(
+//                         "Tentang Saya",
+//                         style: TextStyle(
+//                           fontSize: 20.0,
+//                           fontWeight: FontWeight.bold,
+//                         ),
+//                       ),
 
-
-card(
-  elevation: 8,
-  child = Padding(
-    //padding
-    padding: const EdgeInsets.all(20.0),
-    //membuat column untuk menempatkan text Title
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        const Text(
-          "Tentang Saya",
-          style: TextStyle(
-            fontSize: 20.0,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-        const SizedBox(height: 12.0),
-        Text(
-          "Halo, nama saya Yehezkiel Arisandi Bulan. Saya seorang pengembang aplikasi mobile dengan pengalaman lebih dari X tahun dalam mengembangkan aplikasi Android dan iOS menggunakan Flutter. Saya memiliki minat besar pada pengembangan UI/UX yang responsif, integrasi API, serta penerapan arsitektur aplikasi yang efisien. Saya selalu antusias mempelajari teknologi baru untuk meningkatkan kualitas produk digital.",
-          style: TextStyle(fontSize: 15.0, color: Colors.grey[700], height: 1.5),
-          textAlign: TextAlign.justify,
-        ),
-      ],
-    ),
-  ),
-),// import 'package:flutter/material.dart';
-
-
-
-
-
-
-
-
-          //     Card(
-          //       elevation: 10,
-          //       shadowColor: Colors.blue,
-          //       clipBehavior: Clip.antiAlias,
-          //       child: Container(
-          //         padding: EdgeInsets.all(12.0),
-          //         decoration: BoxDecoration(
-          //           gradient: LinearGradient(
-          //             begin: Alignment.topLeft,
-          //             end: Alignment.bottomRight,
-          //             colors: [Colors.red, Colors.blue],
-          //           ),
-          //         ),
-          //         child: Text(
-          //           "Gradient Card",
-          //           style: TextStyle(fontSize: 12.0, color: Colors.white),
-          //         ),
-          //       ),
-          //     ),
-          //   ],
-          // ),
-
-          // child: Column(
-          //   children: (
-          //     //Todo
-          //     //buat circle foto
-          //     Container(
-          //       decoration: BoxDecoration(
-          //         shape: BoxShape.circle,
-          //       ),
-          //       child: CircleAvatar(
-          //         radius: 28.0,
-          //          backgroundColor: Colors.green,
-          //          backgroundImage: AssetImage(assetName),
-          //       ),
-          //     ),
-          //   ),
-
-          // circle
-
-          // //buat text nama
-          // //buat container title
-          // //buat profil flower dll
+//                       const SizedBox(height: 12.0),
+//                       Text(
+//                         "Halo, nama saya Yehezkiel Arisandi Bulan. Saya seorang pengembang aplikasi mobile dengan pengalaman lebih dari X tahun dalam mengembangkan aplikasi Android dan iOS menggunakan Flutter. Saya memiliki minat besar pada pengembangan UI/UX yang responsif, integrasi API, serta penerapan arsitektur aplikasi yang efisien. Saya selalu antusias mempelajari teknologi baru untuk meningkatkan kualitas produk digital.",
+//                         style: TextStyle(
+//                           fontSize: 15.0,
+//                           color: Colors.grey[700],
+//                           height: 1.5,
+//                         ),
+//                         textAlign: TextAlign.justify,
+//                       ),
+//                     ],
+//                   ),
+//                 ),
+//               ),
+//             ],
+//           ),
 //         ),
 //       ),
 //     );
 //   }
 // }
+
+
+
+
+
+
+
+
+
+
+//           //     Card(
+//           //       elevation: 10,
+//           //       shadowColor: Colors.blue,
+//           //       clipBehavior: Clip.antiAlias,
+//           //       child: Container(
+//           //         padding: EdgeInsets.all(12.0),
+//           //         decoration: BoxDecoration(
+//           //           gradient: LinearGradient(
+//           //             begin: Alignment.topLeft,
+//           //             end: Alignment.bottomRight,
+//           //             colors: [Colors.red, Colors.blue],
+//           //           ),
+//           //         ),
+//           //         child: Text(
+//           //           "Gradient Card",
+//           //           style: TextStyle(fontSize: 12.0, color: Colors.white),
+//           //         ),
+//           //       ),
+//           //     ),
+//           //   ],
+//           // ),
+
+//           // child: Column(
+//           //   children: (
+//           //     //Todo
+//           //     //buat circle foto
+//           //     Container(
+//           //       decoration: BoxDecoration(
+//           //         shape: BoxShape.circle,
+//           //       ),
+//           //       child: CircleAvatar(
+//           //         radius: 28.0,
+//           //          backgroundColor: Colors.green,
+//           //          backgroundImage: AssetImage(assetName),
+//           //       ),
+//           //     ),
+//           //   ),
+
+//           // circle
+
+//           // //buat text nama
+//           // //buat container title
+//           // //buat profil flower dll
+// //         ),
+// //       ),
+// //     );
+// //   }
+// // }
