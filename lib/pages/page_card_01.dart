@@ -213,7 +213,6 @@ class MyCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       //container dengan circle avatar + foto
-                      //Row dengan 3 Row
                       Container(
                         //container dengan BoxDecoration circular
                         decoration: BoxDecoration(
@@ -253,12 +252,13 @@ class MyCard extends StatelessWidget {
                             const SizedBox(height: 10),
 
                             //mainAxisAlignment untuk mengatur jarak icon
+                            //Row dengan 3 Row
                             Row(
                               mainAxisAlignment: MainAxisAlignment.start,
                               children: [
-                                text(100, "Followers", StepStyle(fontSize: 12.0, color: Colors.black)),
+                                Text("100 Followers", style: TextStyle(fontSize: 12.0, color: Colors.black)),
                                 Text("25 years", style: TextStyle(fontSize: 12.0, color: Colors.black)),
-                                text(250 projects, "Projects", TextStyle(fontSize: 12.0, color: Colors.black)),
+                                Text("250 Projects", style: TextStyle(fontSize: 12.0, color: Colors.black)),
                               ],
                             ),
                         ],
@@ -267,20 +267,17 @@ class MyCard extends StatelessWidget {
                   ),
                 ),
               ),
-              Card(
-                shape: RoundedRectangleBorder(
-
-
+            ],
+          ),
+          //wriping with padding
+          child: Row(
+            mainAxisAlignment: ,
+              children: [
+                Icon(Icons.favorite, color: Colors.red),
+                SizedBox(width: 8.0),
+                Text("12 Likes", style: TextStyle(fontSize: 12.0)),
+                Text(data)
                             
-                      Text(
-                        "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
-                        style: TextStyle(fontSize: 14.0),
-                      ),
-                    ],
-                  ),
-                ),
-
-//             ],
 //           ),
 //         ),
 //       ),
