@@ -281,6 +281,18 @@ class MyCard extends StatelessWidget {
                                 backgroundImage: AssetImage('assets/images/image2.jpg'),
                               ),
                             ),
+
+                            decoration: BoxDecoration(
+                              shape: BoxShape.circle,
+                              border: Border.all(color: Colors.white, width: 4),
+                              boxShadow: [
+                                BoxShadow(
+                                  color: Colors.black.withValues(alpha: 0,2),
+                                  blurRadius: 10,
+                                  //offset(x,y) positf kekanan
+                                  offset: Offset(0, 5),
+                                ),
+                              ],
                               
                               
                               
