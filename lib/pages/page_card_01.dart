@@ -217,33 +217,35 @@ class MyCard extends StatelessWidget {
                       //container dengan BoxDecoration circular
                       //dengan text "Flower Developer"
                       //Row dengan 3 Row
-//                       Container(
-//                         decoration: BoxDecoration(
-//                           //circle kita bisa tab untuk shortcut
-//                           //"circle"
-//                           shape: BoxShape.circle,
-//                         ),
-//                         child: CircleAvatar(
-//                           radius: 40.0,
-//                           backgroundImage: AssetImage('assets/foto1.jpg'),
-//                         ),
-//                       ),
-//                       SizedBox(width: 16.0),
-//                       Column(
-//                         crossAxisAlignment: CrossAxisAlignment.start,
-//                         children: [
-//                           Text(
-//                             "Card dengan Rounded Corners",
-//                             style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
-//                           ),
-//                           SizedBox(height: 10),
-//                       Text(
-//                         "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
-//                         style: TextStyle(fontSize: 14.0),
-//                       ),
-//                     ],
-//                   ),
-//                 ),
+                      Container(
+                        decoration: BoxDecoration(
+                          //circle kita bisa tab untuk shortcut
+                          //"circle"
+                          shape: BoxShape.circle,
+                        ),
+                        child: CircleAvatar(
+                          radius: 60.0,
+                          backgroundImage: AssetImage('assets/foto1.jpg'),
+                        ),
+                      ),
+
+                //       SizedBox(width: 16.0),
+
+                //       Column(
+                //         crossAxisAlignment: CrossAxisAlignment.start,
+                //         children: [
+                //           Text(
+                //             "Card dengan Rounded Corners",
+                //             style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
+                //           ),
+                //           SizedBox(height: 10),
+                //       Text(
+                //         "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
+                //         style: TextStyle(fontSize: 14.0),
+                //       ),
+                //     ],
+                //   ),
+                // ),
 
 //             ],
 //           ),
