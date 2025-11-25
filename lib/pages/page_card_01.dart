@@ -229,15 +229,15 @@ class MyCard extends StatelessWidget {
                         ),
                       ),
 
-                //       SizedBox(width: 16.0),
+                      SizedBox(width: 16.0),
 
-                //       Column(
-                //         crossAxisAlignment: CrossAxisAlignment.start,
-                //         children: [
-                //           Text(
-                //             "Card dengan Rounded Corners",
-                //             style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
-                //           ),
+                      Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        children: [
+                          Text(
+                            "Yehezkiel Arisndi Bulan",
+                            style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
+                          ),
                 //           SizedBox(height: 10),
                 //       Text(
                 //         "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
