@@ -98,13 +98,13 @@ class MyCard extends StatelessWidget {
 
               Card(
                 shape: RoundedRectangleBorder(
-                  borderRadius: BorderRadiusGeometry.circular(16),
+                  borderRadius: BorderRadius.circular(16),
                   side: BorderSide(color: Colors.red, width: 2),
                 ),
                 borderOnForeground: true,
                 child: Text(
-                  "Border tiak menimpa konten",
-                  style: TextStyle(fontSize: 10.0)
+                  "Border tidak menimpa konten",
+                  style: TextStyle(fontSize: 10.0),
                 ),
               ),
 
@@ -114,35 +114,82 @@ class MyCard extends StatelessWidget {
                 clipBehavior: Clip.antiAlias,
                 child: Text(
                   "Anti alias clip Card",
-                  style: TextStyle(fontSize: 14.0)
+                  style: TextStyle(fontSize: 14.0),
                 ),
               ),
               Card(
                 semanticContainer: true,
+                child: const Padding(
+                  padding: EdgeInsets.all(8.0),
+                  child: Text("Smantic true", style: TextStyle(fontSize: 14.0)),
+                ),
+              ),
+
+              const SizedBox(height: 10),
+
+              Card(
+                shadowColor: Colors.red,
                 child: Padding(
+                  padding: const EdgeInsets.all(8.0),
+                  child: Text("Shadow color card"),
+                ),
+              ),
+
+              const SizedBox(height: 10),
+
+              Card(
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(30.0),
+                ),
+                child: Padding(
+                  padding: EdgeInsets.all(8.0),
                   child: Text(
-                    "Smantic true",
-                    style: TextStyle(fontSize: 14.0,
-                    ),
-                  ),
-                )
-
-                Card(
-                  shadowColor: Colors.red,
-                  child: Padding(
-                    padding: const EdgeInsetsGeometry.all(8.0)
-                  ),
-                )
-
-                Card(
-                  shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(30.0)),
-                  child: Padding(
-                    padding: const EdgeInsetsGeometry.all(8.0),
-                    child: Text(
-                      "Custom border Radius Card", 
-                      style: TextStyle(fontSize: 14.0)),
+                    "Custom border Radius Card",
+                    style: TextStyle(fontSize: 14.0),
                   ),
                 ),
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+
+card(
+  elevation: 8,
+  child = Padding(
+    //padding
+    padding: const EdgeInsets.all(20.0),
+    //membuat column untuk menempatkan text Title
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        const Text(
+          "Tentang Saya",
+          style: TextStyle(
+            fontSize: 20.0,
+            fontWeight: FontWeight.bold,
+          ),
+        ),
+        const SizedBox(height: 12.0),
+        Text(
+          "Halo, nama saya Yehezkiel Arisandi Bulan. Saya seorang pengembang aplikasi mobile dengan pengalaman lebih dari X tahun dalam mengembangkan aplikasi Android dan iOS menggunakan Flutter. Saya memiliki minat besar pada pengembangan UI/UX yang responsif, integrasi API, serta penerapan arsitektur aplikasi yang efisien. Saya selalu antusias mempelajari teknologi baru untuk meningkatkan kualitas produk digital.",
+          style: TextStyle(fontSize: 15.0, color: Colors.grey[700], height: 1.5),
+          textAlign: TextAlign.justify,
+        ),
+      ],
+    ),
+  ),
+),// import 'package:flutter/material.dart';
+
+
+
+
+
+
 
 
           //     Card(
