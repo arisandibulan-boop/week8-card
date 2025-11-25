@@ -213,11 +213,9 @@ class MyCard extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       //container dengan circle avatar + foto
-                      //Text name
-                      //container dengan BoxDecoration circular
-                      //dengan text "Flower Developer"
                       //Row dengan 3 Row
                       Container(
+                        //container dengan BoxDecoration circular
                         decoration: BoxDecoration(
                           //circle kita bisa tab untuk shortcut
                           //"circle"
@@ -234,26 +232,33 @@ class MyCard extends StatelessWidget {
                       Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
+                          //Text name
                           Text(
                             "Yehezkiel Arisndi Bulan",
                             style: TextStyle(fontSize: 16.0, fontWeight: FontWeight.bold),
                           ),
-                //           SizedBox(height: 10),
-                //       Text(
-                //         "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
-                //         style: TextStyle(fontSize: 14.0),
-                //       ),
-                //     ],
-                //   ),
-                // ),
 
-//             ],
-//           ),
-//         ),
-//       ),
-//     );
-//   }
-// }
+                          SizedBox(height: 10),
+                          //Buat text "Flutter Developer"
+                          Text(
+                            "Flutter Developer",
+                            style: TextStyle(fontSize: 14.0, color: Colors.grey[600]),
+                          ),
+                      Text(
+                        "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
+                        style: TextStyle(fontSize: 14.0),
+                      ),
+                    ],
+                  ),
+                ),
+
+// //             ],
+// //           ),
+// //         ),
+// //       ),
+// //     );
+// //   }
+// // }
 
 
 
