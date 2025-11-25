@@ -223,7 +223,8 @@ class MyCard extends StatelessWidget {
                         ),
                         child: CircleAvatar(
                           radius: 60.0,
-                          backgroundImage: AssetImage('assets/foto1.jpg'),
+                          backgroundColor: Colors.green,
+                          backgroundImage: AssetImage('assets/images/image1.jpg'),
                         ),
                       ),
 
@@ -239,11 +240,38 @@ class MyCard extends StatelessWidget {
                           ),
 
                           SizedBox(height: 10),
+
                           //Buat text "Flutter Developer"
                           Text(
                             "Flutter Developer",
-                            style: TextStyle(fontSize: 14.0, color: Colors.grey[600]),
-                          ),
+                            style: TextStyle(
+                              fontSize: 14.0, 
+                              color: Colors.grey[600]
+                              ),
+                            ),
+
+                            const SizedBox(height: 10),
+
+                            //mainAxisAlignment untuk mengatur jarak icon
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.start,
+                              children: [
+                                text(100, "Followers", StepStyle(fontSize: 12.0, color: Colors.black)),
+                                Text("25 years", style: TextStyle(fontSize: 12.0, color: Colors.black)),
+                                text(250 projects, "Projects", TextStyle(fontSize: 12.0, color: Colors.black)),
+                              ],
+                            ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              Card(
+                shape: RoundedRectangleBorder(
+
+
+                            
                       Text(
                         "Ini adalah contoh card dengan sudut membulat menggunakan RoundedRectangleBorder.",
                         style: TextStyle(fontSize: 14.0),
@@ -252,29 +280,29 @@ class MyCard extends StatelessWidget {
                   ),
                 ),
 
-// //             ],
-// //           ),
-// //         ),
-// //       ),
-// //     );
-// //   }
-// // }
+//             ],
+//           ),
+//         ),
+//       ),
+//     );
+//   }
+// }
 
 
 
-//           //     Card(
-//           //       elevation: 10,
-//           //       shadowColor: Colors.blue,
-//           //       clipBehavior: Clip.antiAlias,
-//           //       child: Container(
-//           //         padding: EdgeInsets.all(12.0),
-//           //         decoration: BoxDecoration(
-//           //           gradient: LinearGradient(
-//           //             begin: Alignment.topLeft,
-//           //             end: Alignment.bottomRight,
-//           //             colors: [Colors.red, Colors.blue],
-//           //           ),
-//           //         ),
+              // Card(
+              //   elevation: 10,
+              //   shadowColor: Colors.blue,
+              //   clipBehavior: Clip.antiAlias,
+              //   child: Container(
+              //     padding: EdgeInsets.all(12.0),
+              //     decoration: BoxDecoration(
+              //       gradient: LinearGradient(
+              //         begin: Alignment.topLeft,
+              //         end: Alignment.bottomRight,
+              //         colors: [Colors.red, Colors.blue],
+              //       ),
+              //     ),
 //           //         child: Text(
 //           //           "Gradient Card",
 //           //           style: TextStyle(fontSize: 12.0, color: Colors.white),
