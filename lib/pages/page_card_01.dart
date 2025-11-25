@@ -212,7 +212,6 @@ class MyCard extends StatelessWidget {
                   child: Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      //container dengan circle avatar + foto
                       Container(
                         //container dengan BoxDecoration circular
                         decoration: BoxDecoration(
@@ -267,11 +266,26 @@ class MyCard extends StatelessWidget {
                             Padding(
                               padding: const EdgeInsets.all(8.0),
                               child: Column(
+
+                                //container dengan circle avatar + foto
+                            Container(
+                              decoration: BoxDecoration(
+                                shape: BoxShape.circle,
+                                border: Border.all(color: Colors.white, width: 4),
+                              ),
+                              //circle kita bisa tab untuk shortcut
+                              //"circle"
+                              child: CircleAvatar(
+                                radius: 28.0,
+                                backgroundColor: Colors.green,
+                                backgroundImage: AssetImage('assets/images/image2.jpg'),
+                              ),
+                            ),
                               
                               
                               
-                                                      ,
-                            )],
+                                                      
+                            
                       ),
                     ],
                   ),
