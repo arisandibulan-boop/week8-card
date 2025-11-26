@@ -266,6 +266,8 @@ class MyCard extends StatelessWidget {
                             Padding(
                               padding: const EdgeInsets.all(8.0),
                               child: Column(
+                                crossAxisAlignment: CrossAxisAlignment.center,
+                                children: [
 
                                 //container dengan circle avatar + foto
                             Container(
@@ -282,12 +284,16 @@ class MyCard extends StatelessWidget {
                               ),
                             ),
 
+                            
                             decoration: BoxDecoration(
                               shape: BoxShape.circle,
-                              border: Border.all(color: Colors.white, width: 4),
+                              border: Border.all(
+                                color: Colors.white, 
+                                width: 4,
+                              ),
                               boxShadow: [
                                 BoxShadow(
-                                  color: Colors.black.withValues(alpha: 0,2),
+                                  color: Colors.black.withOpacity(0.2),
                                   blurRadius: 10,
                                   //offset(x,y) positf kekanan
                                   offset: Offset(0, 5),
@@ -295,7 +301,8 @@ class MyCard extends StatelessWidget {
                               ],
                             ),
 
-                            sizedBox(height: 10),
+                            SizedBox(height: 10),
+
                             //Text nama
                             Text(
                               "Yehezkiel Arisandi Bulan",
@@ -306,6 +313,105 @@ class MyCard extends StatelessWidget {
                               ),
                             ),
                             
+                            SizedBox(height: 10),
+
+                            Conttainer(
+                              decoration: BoxDecoration(
+                                color: Colors.blue,
+                                borderRadius: BorderRadius.circular(20.0),
+                              ),
+                              child: const Text(
+                                "Flutter Developer",
+                                style: TextStyle(
+                                  fontSize: 16.0,
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w500,
+                                ),
+                              ),
+                            ),
+
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                              children: [
+                                //column 1 isi dengan 2 Row 100 dan isi Followers
+                                Text(
+                                  "100",
+                                  style: TextStyle(fontSize: 11.0,
+                                  fontWeight: FontWeight.bold,
+                                  color: Colors.white),
+                                  //garis vertical
+                                  SizedBox(
+                                    height: 40.0,
+                                    child: VerticalDivider(thickness: 1,
+                                      color: Colors.black, width: 1),
+                                  ),
+                                  SizedBox(width: 5),
+                            Row(
+                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                              children: [
+                                Text(
+                                  "Followers",
+                                  style: TextStyle(fontSize: 11.0,
+                                  fontWeight: FontWeight.bold,
+                                  color: Colors.white),
+                                  sizedBox(
+                                    height: 40,
+                                    child: VerticalDivider(thickness: 1,
+                                      color: Colors.black, width: 1),
+                                ),
+                                SizedBox(width: 5),
+                                Row(
+                                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                                  children: [
+                                    //column 2 isi dengan 2 Row 100 dan isi followers
+                                    Text(
+                                      "100",
+                                      style: TextStyle(fontSize: 11.0,
+                                      fontWeight: FontWeight.bold,
+                                    color: Colors.white),
+                                  ),
+                                  SizedBox(
+                                    height: 40,
+                                    child: VerticalDivider(thickness: 1,
+                                      color: Colors.black, width: 1),
+                                  SizedBox(
+                                    height: 40,
+                                    child: VerticalDivider(thickness: 1,
+                                      color: Colors.black, width: 1),
+                                  ),
+                                  SizedBox(width: 5),
+                                Row(
+                                  mainAxisAlignment: MainAxisAlignment.spaceEvenly,
+                                  children: [
+                                    Text(
+                                      "Followers",
+                                      style: TextStyle(fontSize: 11.0,
+                                      fontWeight: FontWeight.bold,
+                                      color: Colors.white),
+                                      SizedBox(
+                                        height: 40.0,
+                                        child: VerticalDivider(thickness: 1,
+                                          color: Colors.black, width: 1),
+                                      ),
+
+                                      
+
+
+
+
+
+
+
+
+
+
+
+                                ),
+                                Icon(Icons.favorite, color: Colors.red),
+                                SizedBox(width: 8.0),
+                                Text("12 Likes", style: TextStyle(fontSize: 12.0)),
+                                ),
+                              ],
                               
                               
                               
