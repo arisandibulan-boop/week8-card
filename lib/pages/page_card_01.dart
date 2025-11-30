@@ -41,11 +41,14 @@ class MyCard extends StatelessWidget {
 
               Card(
                 //tinggi bayangan
-                elevation: 8, 
+                elevation: 8,
                 color: Colors.yellow,
-                child: Text(
-                  "Tinggi bayangan Shadow",
-                  style: TextStyle(fontSize: 12.0),
+                child: Padding(
+                  padding: const EdgeInsets.all(8.0),
+                  child: Text(
+                    "Tinggi bayangan Shadow",
+                    style: TextStyle(fontSize: 12.0),
+                  ),
                 ),
               ),
 
@@ -91,11 +94,7 @@ class MyCard extends StatelessWidget {
                 margin: EdgeInsets.all(16.0),
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
-                  child: Text(
-                    "Margin Card", 
-                    style: TextStyle(
-                      fontSize: 10.0)
-                  ),
+                  child: Text("Margin Card", style: TextStyle(fontSize: 10.0)),
                 ),
               ),
 
@@ -107,30 +106,35 @@ class MyCard extends StatelessWidget {
                   side: BorderSide(color: Colors.red, width: 2),
                 ),
                 borderOnForeground: true,
-                child: Text(
-                  "Border tidak menimpa konten",
-                  style: TextStyle(fontSize: 10.0),
+                child: Padding(
+                  padding: const EdgeInsets.all(8.0),
+                  child: Text(
+                    "Border tidak menimpa konten",
+                    style: TextStyle(fontSize: 10.0),
+                  ),
                 ),
               ),
 
               SizedBox(height: 15),
 
               Card(
+                elevation: 8,
+                shadowColor: Colors.red,
                 clipBehavior: Clip.antiAlias,
-                child: Text(
-                  "Anti alias clip Card",
-                  style: TextStyle(fontSize: 14.0),
+                child: Padding(
+                  padding: const EdgeInsets.all(8.0),
+                  child: Text(
+                    "Anti alias clip Card",
+                    style: TextStyle(fontSize: 14.0),
+                  ),
                 ),
               ),
+
               Card(
                 semanticContainer: true,
                 child: const Padding(
                   padding: EdgeInsets.all(8.0),
-                  child: Text(
-                    "Smantic true", 
-                    style: TextStyle(
-                      fontSize: 14.0)
-                  ),
+                  child: Text("Smantic true", style: TextStyle(fontSize: 14.0)),
                 ),
               ),
 
@@ -140,8 +144,7 @@ class MyCard extends StatelessWidget {
                 shadowColor: Colors.red,
                 child: Padding(
                   padding: const EdgeInsets.all(8.0),
-                  child: Text(
-                    "Shadow color card"),
+                  child: Text("Shadow color card"),
                 ),
               ),
 
@@ -159,6 +162,7 @@ class MyCard extends StatelessWidget {
                   ),
                 ),
               ),
+
               Card(
                 elevation: 8,
                 child: Padding(
@@ -194,7 +198,7 @@ class MyCard extends StatelessWidget {
 
               Card(
                 elevation: 8,
-                shadowColor: Colors.red,  
+                shadowColor: Colors.red,
                 //contoh memotong gradient melengkung
                 //dan jika tidak digunakan maka akan menjadi kotak biasa
                 clipBehavior: Clip.antiAlias,
@@ -206,6 +210,7 @@ class MyCard extends StatelessWidget {
                       colors: [Colors.red, Colors.blue],
                     ),
                   ),
+                  padding: const EdgeInsets.all(12.0),
                   child: Text(
                     "Gradient Card dengan Clip Anti Alias",
                     style: TextStyle(fontSize: 12.0, color: Colors.white),
@@ -237,7 +242,9 @@ class MyCard extends StatelessWidget {
                         child: CircleAvatar(
                           radius: 60.0,
                           backgroundColor: Colors.green,
-                          backgroundImage: AssetImage('assets/images/image1.jpg'),
+                          backgroundImage: AssetImage(
+                            'assets/images/image1.jpg',
+                          ),
                         ),
                       ),
 
@@ -250,8 +257,9 @@ class MyCard extends StatelessWidget {
                           Text(
                             "Yehezkiel Arisndi Bulan",
                             style: TextStyle(
-                              fontSize: 16.0, 
-                              fontWeight: FontWeight.bold),
+                              fontSize: 16.0,
+                              fontWeight: FontWeight.bold,
+                            ),
                           ),
 
                           SizedBox(height: 6),
@@ -266,135 +274,102 @@ class MyCard extends StatelessWidget {
                               vertical: 6,
                               horizontal: 16,
                             ),
-                          child: Text(
-                            "Flutter Developer",
-                            style: TextStyle(
-                              fontSize: 16, 
-                              color: Colors.white,
-                              fontWeight: FontWeight.w500
+                            child: Text(
+                              "Flutter Developer",
+                              style: TextStyle(
+                                fontSize: 16,
+                                color: Colors.white,
+                                fontWeight: FontWeight.w500,
                               ),
                             ),
                           ),
 
-                            SizedBox(height: 10),
-                            //mainAxisAlignment untuk mengatur jarak icon
-                            //Row dengan 3 Row
-                            Row(
-                              mainAxisAlignment: MainAxisAlignment.start,
-                              children: [
-                                Text("100 Followers", 
-                                style: TextStyle(
-                                  fontSize: 12.0, 
-                                  color: Colors.black)),
-                                SizedBox(width: 10.0),
-                                Text("25 years", 
-                                style: TextStyle(
-                                  fontSize: 12.0, 
-                                  color: Colors.black)),
-                                SizedBox(width: 10.0),
-                                Text("250 Projects", 
-                                style: TextStyle(
-                                  fontSize: 12.0, 
-                                  color: Colors.black)),
-                              ],
-                            ),
+                          SizedBox(height: 10),
 
-                            Padding(
-                              padding: const EdgeInsets.all(8.0),
-                              child: Column(
-                                crossAxisAlignment: CrossAxisAlignment.center,
-                                children: [
+                          //mainAxisAlignment untuk mengatur jarak icon
+                          //Row dengan 3 Row
+                          Row(
+                            mainAxisAlignment: MainAxisAlignment.start,
+                            children: [
+                              Text(
+                                "100 Followers",
+                                style: TextStyle(
+                                  fontSize: 12.0,
+                                  color: Colors.black,
+                                ),
+                              ),
+                              SizedBox(width: 10.0),
+                              Text(
+                                "25 years",
+                                style: TextStyle(
+                                  fontSize: 12.0,
+                                  color: Colors.black,
+                                ),
+                              ),
+                              SizedBox(width: 10.0),
+                              Text(
+                                "250 Projects",
+                                style: TextStyle(
+                                  fontSize: 12.0,
+                                  color: Colors.black,
+                                ),
+                              ),
+                            ],
+                          ),
+
+                          Padding(
+                            padding: const EdgeInsets.all(8.0),
+                            child: Column(
+                              crossAxisAlignment: CrossAxisAlignment.center,
+                              children: [
                                 //container dengan circle avatar + foto
-                            Container(
-                              decoration: BoxDecoration(
-                                shape: BoxShape.circle,
-                                border: Border.all(color: Colors.white, width: 4),
-                                boxShadow: [
-                                BoxShadow(
-                                  // ignore: deprecated_member_use
-                                  color: Colors.black.withOpacity(0.2),
-                                  blurRadius: 10,
-                                  //offset(x,y) positf kekanan
-                                  offset: Offset(0, 5),
+                                Container(
+                                  decoration: BoxDecoration(
+                                    shape: BoxShape.circle,
+                                    border: Border.all(
+                                      color: Colors.white,
+                                      width: 4,
+                                    ),
+                                    boxShadow: [
+                                      BoxShadow(
+                                        // ignore: deprecated_member_use
+                                        color: Colors.black.withOpacity(0.2),
+                                        blurRadius: 10,
+                                        //offset(x,y) positf kekanan
+                                        offset: Offset(0, 5),
+                                      ),
+                                    ],
+                                  ),
+                                  child: CircleAvatar(
+                                    radius: 28.0,
+                                    backgroundColor: Colors.green,
+                                    backgroundImage: AssetImage(
+                                      'assets/images/image2.jpg',
+                                    ),
+                                    child: Icon(
+                                      Icons.person,
+                                      color: Colors.white,
+                                      size: 30.0,
+                                    ),
+                                  ),
                                 ),
-                              ],
-                            ),
-                              //circle kita bisa tab untuk shortcut
-                              //"circle"
-                              child: CircleAvatar(
-                                radius: 28.0,
-                                backgroundColor: Colors.green,
-                                backgroundImage: AssetImage('assets/images/image2.jpg'),
-                              ),
-                            ),
-
-                            SizedBox(height: 10),
-
-                            //Text nama
-                            Text(
-                              "Yehezkiel Arisandi Bulan",
-                              style: TextStyle(
-                                fontSize: 26.0, 
-                                fontWeight: FontWeight.bold,
-                                color: Colors.white,
-                              ),
-                            ),
-                            
-                            SizedBox(height: 10),
-
-                            Container(
-                              padding: const EdgeInsets.symmetric(
-                                vertical: 6,
-                                horizontal: 16,
-                              ),
-                              decoration: BoxDecoration(
-                                color: Colors.blue,
-                                borderRadius: BorderRadius.circular(20.0),
-                              ),
-                                child: const Text(
-                                "Flutter Developer",
-                                style: TextStyle(
-                                  fontSize: 16.0,
-                                  color: Colors.white,
-                                  fontWeight: FontWeight.w500,
-                                ),
-                              ),
-                            ),
-
-                            Row(
-                              mainAxisAlignment: MainAxisAlignment.spaceEvenly,
-                              children: [
-                                //column 1 isi dengan 2 Row 100 dan isi Followers
-                                column(
+                                SizedBox(height: 8.0),
+                                //wrapping with padding: likes row
+                                Row(
+                                  mainAxisAlignment: MainAxisAlignment.start,
                                   children: [
-                                Text(
-                                  "100",
-                                  style: TextStyle(fontSize: 22.0,
-                                  color: Colors.white,
-                                  ),
-                                ),
-                                Text(
-                                  "Followers",
-                                  style: TextStyle(
-                                    fontWeight: FontWeight.bold,
-                                    color: Colors.white.withValues(alpha: 0.5),
-                                  ),
+                                    Icon(Icons.favorite, color: Colors.red),
+                                    SizedBox(width: 8.0),
+                                    Text(
+                                      "12 Likes",
+                                      style: TextStyle(fontSize: 12.0),
+                                    ),
+                                  ],
                                 ),
                               ],
                             ),
-                                  //garis vertical
-
-
-
-
-
-
-
-                              
-                              
-                              
-                                                      
-                            
+                          ),
+                        ],
                       ),
                     ],
                   ),
@@ -402,69 +377,8 @@ class MyCard extends StatelessWidget {
               ),
             ],
           ),
-          //wriping with padding
-          child: Row(
-            mainAxisAlignment: ,
-              children: [
-                Icon(Icons.favorite, color: Colors.red),
-                SizedBox(width: 8.0),
-                Text("12 Likes", style: TextStyle(fontSize: 12.0)),
-                Text(data)
-                            
-          ),
         ),
       ),
     );
   }
 }
-
-
-
-              // Card(
-              //   elevation: 10,
-              //   shadowColor: Colors.blue,
-              //   clipBehavior: Clip.antiAlias,
-              //   child: Container(
-              //     padding: EdgeInsets.all(12.0),
-              //     decoration: BoxDecoration(
-              //       gradient: LinearGradient(
-              //         begin: Alignment.topLeft,
-              //         end: Alignment.bottomRight,
-              //         colors: [Colors.red, Colors.blue],
-              //       ),
-              //     ),
-//           //         child: Text(
-//           //           "Gradient Card",
-//           //           style: TextStyle(fontSize: 12.0, color: Colors.white),
-//           //         ),
-//           //       ),
-//           //     ),
-//           //   ],
-//           // ),
-
-//           // child: Column(
-//           //   children: (
-//           //     //Todo
-//           //     //buat circle foto
-//           //     Container(
-//           //       decoration: BoxDecoration(
-//           //         shape: BoxShape.circle,
-//           //       ),
-//           //       child: CircleAvatar(
-//           //         radius: 28.0,
-//           //          backgroundColor: Colors.green,
-//           //          backgroundImage: AssetImage(assetName),
-//           //       ),
-//           //     ),
-//           //   ),
-
-//           // circle
-
-//           // //buat text nama
-//           // //buat container title
-//           // //buat profil flower dll
-// //         ),
-// //       ),
-// //     );
-// //   }
-// // }
